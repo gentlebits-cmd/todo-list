@@ -193,3 +193,12 @@ ul li span:hover {
   background: #ffffff;  
   color: #333;
 }
+.error-message{
+    font-weight:bold;
+    color:red;
+    text-align:center;
+    font-size:14px;
+    min-height:20px;
+    margin:20px;
+
+}

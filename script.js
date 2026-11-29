@@ -1,10 +1,13 @@
 const inputBox = document.getElementById("inputt-box");
 const listContainer=document.getElementById("list-container");
 const addBtn=document.getElementById("Addtask");
+const errorMessage=document.getElementById("error-message");
 
 addBtn.addEventListener("click",function(){
+  errorMessage.textContent='';
 if(inputBox.value===''){
-  alert("You must write something");
+  errorMessage.textContent="You must write something";
+  
 
 }
 else{
